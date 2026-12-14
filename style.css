@@ -1,0 +1,279 @@
+body {
+    background-color: #FFFFFF;
+    width: 100%;
+    background-image: url(/img/Decore.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-position-x: right;
+    background-position-y: top;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 222px;
+    font-family: "Google Sans", sans-serif;
+
+}
+
+.hih {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    position: relative;
+    left: 380px;
+
+    font-weight: 400;
+    font-size: 17px;
+
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.eben {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 42px;
+    position: relative;
+    left: 200px;
+
+    font-weight: 500;
+    font-size: 17px;
+
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+}
+
+.eben button {
+    width: 102px;
+    height: 40px;
+
+    opacity: 1;
+    top: 47px;
+    left: 1119px;
+    border-width: 1px;
+    border-radius: 5px;
+    background: none;
+    font-weight: 500;
+    font-size: 17px;
+    cursor: pointer;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+}
+
+.sec1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec1 h3 {
+    color: #DF6951;
+    font-weight: 700;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+
+}
+
+.sec1 h1 {
+    color: #181E4B;
+    font-weight: 700;
+    font-size: 84px;
+    font-family: "Volkhov", serif;
+    line-height: 89px;
+    letter-spacing: -4%;
+    position: relative;
+    top: -24px;
+
+}
+
+.sec1 p {
+    position: relative;
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #5E6282;
+    top: -40px;
+}
+
+.sec1 .hui {
+    width: 170px;
+    height: 60px;
+    background-color: #F1A501;
+    opacity: 1;
+    top: 692px;
+    left: 148px;
+    border-radius: 10px;
+    border: none;
+
+    font-weight: 500;
+    font-size: 18px;
+
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-family: "Google Sans", sans-serif;
+    color: #FFFFFF;
+    cursor: pointer;
+
+}
+
+.gad {
+    width: 52px;
+    height: 52px;
+    background-color: #DF6951;
+    opacity: 1;
+    top: 696px;
+    left: 362px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+
+
+}
+
+.demka {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: #686D77;
+    line-height: 100%;
+    letter-spacing: 0%;
+    position: relative;
+    margin-top: 100px;
+
+}
+
+.real {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: -75px;
+    gap: 40px;
+    top: -66px;
+}
+
+.palka {
+    position: absolute;
+    width: 385px;
+    height: 12px;
+    top: 270px;
+    left: 490px;
+    opacity: 1;
+
+}
+
+.salo {
+
+    top: 140px;
+    left: 950px;
+    position: absolute;
+    opacity: 1;
+
+
+}
+
+.salo2 {
+    position: absolute;
+    top: 208px;
+    left: 1450px;
+    opacity: 1;
+
+}
+
+.sec2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.invalid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 118px;
+ font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+color: #1E1D4C;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding-top: 66px;
+
+}
+.invalid p{
+    
+font-weight: 400;
+font-size: 16px;
+font-family: "Poppins", sans-serif;
+line-height: 26px;
+letter-spacing: 0%;
+text-align: center;
+color: #5E6282;
+}
+
+
+.sec2 h3 {
+    color: #5E6282;
+    font-weight: 600;
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.sec2 h1 {
+    color: #14183E;
+    font-weight: 700;
+    font-size: 50px;
+    font-family: "Volkhov", serif;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+
+}
+
+.fly {
+    box-shadow: 0px 1.85px 3.15px 0px #00000001;
+
+    box-shadow: 0px 8.15px 6.52px 0px #00000002;
+
+    box-shadow: 0px 20px 13px 0px #00000003;
+
+    box-shadow: 0px 38.52px 25.48px 0px #00000003;
+
+    box-shadow: 0px 64.81px 46.85px 0px #00000004;
+position: relative;
+
+    box-shadow: 0px 100px 80px 0px #00000005;
+    width: 267px;
+    height: 314px;
+    top: -30px;
+    color: #FFFFFF;
+    opacity: 1;
+    border-radius: 36px;
+
+}
+.sec2 img{
+position: relative;
+left: 50px;
+}
