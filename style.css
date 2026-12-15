@@ -200,6 +200,10 @@ header {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    background-image: url(/img/Group\ 4.svg);
+    background-repeat: no-repeat;
+    background-position-x: 1645px;
+    background-position-y: 10px;
 
 }
 
@@ -208,24 +212,25 @@ header {
     justify-content: center;
     align-items: center;
     gap: 118px;
- font-family: "Open Sans", sans-serif;
+    font-family: "Open Sans", sans-serif;
     font-weight: 600;
     font-size: 20px;
-color: #1E1D4C;
+    color: #1E1D4C;
     line-height: 100%;
     letter-spacing: 0%;
     padding-top: 66px;
 
 }
-.invalid p{
-    
-font-weight: 400;
-font-size: 16px;
-font-family: "Poppins", sans-serif;
-line-height: 26px;
-letter-spacing: 0%;
-text-align: center;
-color: #5E6282;
+
+.invalid p {
+
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #5E6282;
 }
 
 
@@ -262,18 +267,141 @@ color: #5E6282;
     box-shadow: 0px 38.52px 25.48px 0px #00000003;
 
     box-shadow: 0px 64.81px 46.85px 0px #00000004;
-position: relative;
+    position: relative;
 
     box-shadow: 0px 100px 80px 0px #00000005;
     width: 267px;
     height: 314px;
     top: -30px;
-    color: #FFFFFF;
+    background-color: #ffffff;
     opacity: 1;
     border-radius: 36px;
 
 }
-.sec2 img{
-position: relative;
-left: 50px;
+
+.sec2 img {
+    position: relative;
+    left: 50px;
+}
+
+.red {
+    width: 100px;
+    height: 100px;
+    left: 620px;
+    margin-top: 300px;
+    position: absolute;
+    opacity: 1;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 10px;
+    background-color: #DF6951;
+}
+
+.sec3 {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    padding-top: 123px;
+    flex-direction: column;
+}
+
+.sec3 h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: #5E6282;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.sec3 h1 {
+    font-family: "Volkhov", serif;
+    font-weight: 700;
+    font-size: 50px;
+
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+
+}
+.petya{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+ margin-top: 60px;
+    
+}
+.petya div{
+    position: relative;
+   
+box-shadow: 0px 1.85px 3.15px 0px #00000001;
+
+box-shadow: 0px 8.15px 6.52px 0px #00000002;
+
+box-shadow: 0px 20px 13px 0px #00000003;
+
+box-shadow: 0px 38.52px 25.48px 0px #00000003;
+
+box-shadow: 0px 64.81px 46.85px 0px #00000004;
+
+box-shadow: 0px 100px 80px 0px #00000005;
+background-color: #ffffff;
+opacity: 1;
+
+left: -100px;
+
+}
+.petya p{
+    font-family: "Poppins", sans-serif;
+font-weight: 400;
+font-size: 18px;
+color: #5E6282;
+line-height: 125%;
+letter-spacing: 0%;
+
+}
+.petya h4{
+   font-family: "Poppins", sans-serif;
+font-weight: 400;
+font-size: 16px;
+
+line-height: 125%;
+letter-spacing: 0%;
+color: #5E6282;
+}
+.aloo{
+width: 315px;
+height: 130px;
+opacity: 1;
+border-end-end-radius: 24px   ;
+border-end-start-radius: 24px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 103px  ;
+margin-top: -310px;
+margin-left: 180px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.sec4{
+    padding-top: 186px;
 }
